@@ -1,0 +1,147 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+/* Page wrapper */
+.auth-wrapper {
+  min-height: 100vh;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.auth-container {
+  width: 350px;
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  padding: 40px 30px 30px;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.auth-container input {
+  width: 100%;
+  padding: 9px 8px;
+  margin-bottom: 8px;
+  border: 1px solid #dbdbdb;
+  background-color: #fafafa;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.auth-container input:focus {
+  outline: none;
+  border-color: #a8a8a8;
+  background-color: #ffffff;
+}
+
+/* Login Button */
+.signup-btn {
+  width: 100%;
+  background-color: #0095f6;
+  color: #ffffff;
+  border: none;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Disabled look */
+.signup-btn.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  color: #8e8e8e;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.divider span {
+  margin: 0 18px;
+}
+
+/* Facebook Button */
+.facebook-btn {
+  width: 100%;
+  background-color: #385185;
+  color: #ffffff;
+  border: none;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Forgot password */
+.disclaimer {
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+.disclaimer a {
+  color: #00376b;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Footer */
+.footer {
+  width: 350px;
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  margin-top: 10px;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #0095f6;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .auth-wrapper {
+    background-color: #ffffff;
+  }
+
+  .auth-container,
+  .footer {
+    width: 100%;
+    border: none;
+  }
+}

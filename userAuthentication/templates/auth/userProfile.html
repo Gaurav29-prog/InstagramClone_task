@@ -1,0 +1,16 @@
+{% extends 'layouts/app.html' %}
+
+{% block content %}
+<h2>{{ request.user.username }}'s Profile</h2>
+
+<form method="POST" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Save Profile</button>
+</form>
+
+{% if request.user.profile.profile_pic %}
+  <img src="{{ request.user.profile.profile_pic.url }}" alt="Profile pic" width="150">
+{% endif %}
+
+{% endblock %}

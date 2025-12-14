@@ -1,0 +1,45 @@
+{% extends 'layouts/app.html' %}
+
+{% block content %}
+
+<div class="auth-wrapper">
+<p>register</p>
+  <!-- Registration Card -->
+  <div class="auth-container">
+    <div class="logo">Instagram</div>
+
+    <button class="facebook-btn">
+      Log in with Facebook
+    </button>
+
+    <div class="divider">
+      <span>OR</span>
+    </div>
+
+    <form method="POST" action="{% url 'register' %}">
+      {% csrf_token %}
+
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password1" placeholder="Password" required>
+        <input type="password" name="password2" placeholder="Confirm Password" required>
+      <p class="disclaimer">
+        By signing up, you agree to our
+        <a href="#">Terms</a>,
+        <a href="#">Privacy Policy</a> and
+        <a href="#">Cookies Policy</a>.
+      </p>
+
+      <button type="submit" class="signup-btn">
+        Sign up
+      </button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Have an account? <a href="{% url 'login' %}">Log in</a>
+  </div>
+
+</div>
+
+{% endblock %}

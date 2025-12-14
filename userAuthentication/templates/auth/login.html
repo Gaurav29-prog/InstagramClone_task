@@ -1,0 +1,48 @@
+{% extends 'layouts/app.html' %}
+
+{% block content %}
+
+<div class="auth-wrapper">
+<p>login</p>
+  <!-- Login Card -->
+  <div class="auth-container">
+    <div class="logo">Instagram</div>
+
+    {% if form.non_filed_errors %}
+    <small>
+      {{form.non_filed_errors.as_ul}}
+    </small>
+    {% endif %}
+
+    <form method="post" action="{% url 'login' %}">
+      {% csrf_token %}
+
+      <input type="text" name="username" placeholder="Phone number, username, or email" required>
+      <input type="password" name="password" placeholder="Password" required>
+
+      <button type="submit" class="signup-btn">
+        Log in
+      </button>
+    </form>
+
+    <div class="divider">
+      <span>OR</span>
+    </div>
+
+    <button class="facebook-btn">
+      Log in with Facebook
+    </button>
+
+    <p class="disclaimer">
+      <a href="#">Forgot password?</a>
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Don't have an account? <a href="{% url 'register' %}">Sign up</a>
+  </div>
+
+</div>
+
+{% endblock %}
